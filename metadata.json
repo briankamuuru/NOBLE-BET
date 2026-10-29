@@ -1,0 +1,6 @@
+{
+  "name": "Noble Bet",
+  "description": "Premium sports predictions and betting tips app featuring Free Tips, VIP Tips (Pro, Maxbetter, Exclusive, Silver, Gold), and verified VIP History.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

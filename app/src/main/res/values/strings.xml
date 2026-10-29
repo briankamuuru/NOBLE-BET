@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Noble Bet</string>
+    <string name="tagline">Premium Sports Predictions</string>
+    <string name="free_tips_title">FREE TIPS</string>
+    <string name="free_tips_subtitle">Daily Free Tips</string>
+    <string name="vip_tips_title">VIP TIPS</string>
+    <string name="vip_tips_subtitle">Premium Predictions</string>
+    <string name="vip_history_title">VIP HISTORY</string>
+    <string name="vip_history_subtitle">View previous VIP predictions</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tips">Tips</string>
+    <string name="nav_history">History</string>
+    <string name="nav_privacy">Privacy Policy</string>
+    <string name="nav_terms">Terms and Conditions</string>
+    <string name="nav_about">About Noble Bet</string>
+    <string name="nav_contact">Contact Us</string>
+</resources>
